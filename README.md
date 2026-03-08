@@ -10,14 +10,10 @@
 
 ## Description
 
-This project implements a **32-bit MIPS pipelined processor** designed using **VHDL** and tested on an FPGA board.
-
-The processor follows the classic **5-stage pipeline architecture**, allowing multiple instructions to be executed simultaneously in different stages of the pipeline. The design includes the implementation of control signals, pipeline registers, branching logic, and memory operations.
-
-Additional instructions were integrated into the architecture, requiring modifications in the control logic and pipeline stages.
-
+This project implements a **32-bit MIPS pipelined processor** designed using **VHDL** and tested on an FPGA board.  
+The processor follows the classic **5-stage pipeline architecture**, allowing multiple instructions to be executed simultaneously in different stages of the pipeline. The design includes the implementation of control signals, pipeline registers, branching logic, and memory operations.  
+Additional instructions were integrated into the architecture, requiring modifications in the control logic and pipeline stages.  
 The project demonstrates fundamental computer architecture concepts such as instruction pipelining, control signal propagation, and hardware-level implementation of a processor datapath.
-
 
 ## Pipeline Architecture
 
@@ -85,8 +81,7 @@ The processor supports several types of instructions.
 - JUMP
 
 
-Some instructions required additional control logic.
-
+Some instructions required additional control logic.  
 For example:
 - **BNE** and **BGEZ** required additional **AND gates in the MEM stage**.
 - These signals were connected together with the **Branch signal through an OR gate** in order to correctly determine the next value of the Program Counter.
@@ -94,8 +89,7 @@ For example:
 
 ## Branch Logic
 
-Branch instructions are evaluated in the **MEM stage**.
-
+Branch instructions are evaluated in the **MEM stage**.  
 Additional control signals were introduced:
 - `Br_ne`
 - `Br_gez`
@@ -144,10 +138,8 @@ MIPS32-Pipeline/
 
 
 ## Testing
-To validate the functionality of the pipelined processor, a small assembly test program was implemented and executed on the FPGA board.
-
-The program was designed to verify correct instruction execution and to observe the behavior of the pipeline.
-
+To validate the functionality of the pipelined processor, a small assembly test program was implemented and executed on the FPGA board.  
+The program was designed to verify correct instruction execution and to observe the behavior of the pipeline.  
 Two versions of the program were tested:
 
 - **Before hazard resolution**, where instruction dependencies required manual spacing between instructions.
@@ -164,7 +156,6 @@ This allowed verification of the correct operation of the pipeline and the impro
 
 
 ## Author
-
 Francesca Lara Szarka  
 Computer Science Student  
 Technical University of Cluj-Napoca
